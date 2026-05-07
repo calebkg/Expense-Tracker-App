@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "env": [
+    "DATABASE_URL",
+    "SESSION_SECRET"
+  ],
+  "buildCommand": "npm install",
+  "framework": "express"
+}
